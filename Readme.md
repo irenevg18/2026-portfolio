@@ -37,18 +37,8 @@ En esta actividad vamos crear un portfolio interactivo gracia a la manipulación
 
 #### :raised_hand::warning: Antes de empezar :point_down: 
 
-Para utilizar **Tailwind** en nuestro proyecto tendremos que seguir los siguientes pasos:
-
-1. Abrir la carpeta del repositorio en la **terminal**.
-
-2. Ejecutar el siguiente comando: `npm install`.
-
-3. Una vez terminen de instalarse las dependencias, ejecutamos este otro comando: `npm start`.
-
-4. Veremos que nuestra terminal queda inutilizada compilando, así que tendremos que abir otra para ejecutar los [comandos de guardado](#mientras-trabajamos-en-la-actividad)
-
-5. No debemos cerrar la terminal compiladora hasta que queramos pararla. Para ello, utilizamos el comando: `ctrl + c` 
-
+Este proyecto tiene **Tailwind** 🌈✨, pero puedes utilizar CSS puro si así lo prefieres.
+*No necesitas instalar nada ni compilar*
 ---
 
 ### :point_right: **Ejercicio** 
